@@ -3,7 +3,7 @@
 
 package:
   name: r-lcars
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 2d3e5051115877865329ffb6d8ff1be8af9f9f1dd47df0a46246c75ab51e76b6
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
